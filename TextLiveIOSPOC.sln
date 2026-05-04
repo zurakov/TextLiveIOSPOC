@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TextLiveIOSPOC", "TextLiveIOSPOC.csproj", "{5169CCF8-C6F8-A239-92AA-12479BF28EED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5169CCF8-C6F8-A239-92AA-12479BF28EED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5169CCF8-C6F8-A239-92AA-12479BF28EED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5169CCF8-C6F8-A239-92AA-12479BF28EED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5169CCF8-C6F8-A239-92AA-12479BF28EED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {606A5913-F649-411B-AC49-31D4DFE910E9}
+	EndGlobalSection
+EndGlobal
