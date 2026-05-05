@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TextLiveIOSPOC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+474076d25504d7bb81e74e443b699e33b6262656")]
 [assembly: System.Reflection.AssemblyProductAttribute("TextLiveIOSPOC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TextLiveIOSPOC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
