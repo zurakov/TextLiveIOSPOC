@@ -397,3 +397,15 @@ C:\Users\Zafar\Desktop\TextLiveIOSPOC\obj\Debug\net9.0-windows10.0.19041.0\win10
 C:\Users\Zafar\Desktop\TextLiveIOSPOC\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\qualifiers.txt
 C:\Users\Zafar\Desktop\TextLiveIOSPOC\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\qualifiers.txt.intermediate
 C:\Users\Zafar\Desktop\TextLiveIOSPOC\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\MultipleQualifiersPerDimensionFound.txt
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\ClosedXML.dll
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\ClosedXML.Parser.dll
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\CommunityToolkit.Maui.dll
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\CommunityToolkit.Maui.Core.dll
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\DocumentFormat.OpenXml.dll
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\ExcelNumberFormat.dll
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\RBush.dll
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\SixLabors.Fonts.dll
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\System.IO.Packaging.dll
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\bin\Debug\net9.0-windows10.0.19041.0\win10-x64\System.Speech.dll
+C:\Users\Zafar\Desktop\TextLiveIOSPOC\obj\Debug\net9.0-windows10.0.19041.0\win10-x64\TextLiveIOSPOC.sourcelink.json
